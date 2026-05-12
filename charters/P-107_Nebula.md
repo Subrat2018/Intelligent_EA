@@ -1,0 +1,1 @@
+Project Nebula: Creative AI. Lead: Kevin Post. Status: In-progress. Focus: Generating automated marketing templates.

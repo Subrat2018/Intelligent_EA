@@ -1,0 +1,1 @@
+Project Aurora: Marketing Refresh. Lead: Lisa Wong. Status: Closed. Successfully delivered under budget in February 2026.

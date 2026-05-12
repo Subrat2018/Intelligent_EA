@@ -1,0 +1,1 @@
+Project Titan: API Gateway Foundation. Lead: Marcus Thorne. Status: Delayed. Reason: Technical debt in the Auth loop (Ticket T-801). Critical for Phoenix.

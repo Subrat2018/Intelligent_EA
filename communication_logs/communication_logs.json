@@ -1,0 +1,60 @@
+[
+  {
+    "timestamp": "2026-03-20T09:00:00Z",
+    "channel": "#project-phoenix",
+    "user": "Sarah Chen",
+    "message": "Daily Check-in: We are officially 15% over budget on P-101. @Elena Rodriguez, do we have approval for two more contractors to speed up the migration?"
+  },
+  {
+    "timestamp": "2026-03-20T09:15:00Z",
+    "user": "Elena Rodriguez",
+    "message": "Sarah, negative on the contractors. Policy HR-2026-04 is in effect due to the Q3 shortfall. We are in a hiring freeze for Operations. You'll have to share resources with Engineering."
+  },
+  {
+    "timestamp": "2026-03-20T10:30:00Z",
+    "channel": "#eng-war-room",
+    "user": "Marcus Thorne",
+    "message": "Just saw Ticket T-801 (API Gateway Latency). It's a mess. The legacy Auth loop is causing 500ms delays. This is why P-102 (Titan) is flagged as Delayed."
+  },
+  {
+    "timestamp": "2026-03-20T11:45:00Z",
+    "channel": "#eng-war-room",
+    "user": "Jamie Lan",
+    "message": "I'd love to help Marcus with T-801, but I'm pinned to P-104 (Iron-Clad). David Vark just assigned me T-815. Security patches take priority per company guidelines."
+  },
+  {
+    "timestamp": "2026-03-21T08:20:00Z",
+    "channel": "#general",
+    "user": "Lisa Wong",
+    "message": "Shoutout to the team! Project Aurora (P-103) is officially Closed. Delivered 5% under budget. Special thanks to Kevin Post for the AI-generated assets."
+  },
+  {
+    "timestamp": "2026-03-21T13:00:00Z",
+    "channel": "#customer-success",
+    "user": "Jordan Smith",
+    "message": "Urgent: We have a major issue on P-105 (Velocity). Ticket T-804 is a confirmed data leak in staging. Needs immediate eyes. @Marcus Thorne @Jamie Lan anyone?"
+  },
+  {
+    "timestamp": "2026-03-21T13:10:00Z",
+    "user": "David Vark",
+    "message": "Jordan, I'm pulling Marcus off the Titan API fix to look at that leak (T-804). Security and Compliance first. Sarah, expect more delays on Phoenix (P-101) as a result."
+  },
+  {
+    "timestamp": "2026-03-22T09:00:00Z",
+    "channel": "#project-phoenix",
+    "user": "Sarah Chen",
+    "message": "If Marcus is off Titan, we can't hit our P-101 milestone. That's a 1:1 day slip. Can we deprioritize P-108 (Helios) to free up some cycles?"
+  },
+  {
+    "timestamp": "2026-03-22T10:05:00Z",
+    "channel": "#marketing-internal",
+    "user": "Kevin Post",
+    "message": "Working on P-107 (Nebula) assets. T-814 is done. Moving on to template automation. Does anyone know if the Zenith (P-106) DB migration affects our access?"
+  },
+  {
+    "timestamp": "2026-03-22T11:30:00Z",
+    "channel": "#eng-war-room",
+    "user": "Marcus Thorne",
+    "message": "Update on T-810: The cross-project bottleneck is real. The Phoenix API fix depends on a core change in Titan. I'm essentially a single point of failure right now. Send coffee."
+  }
+]

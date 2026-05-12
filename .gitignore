@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+
+# Runtime state
+logs/
+chat_memory.db
+checkpoints.db
+checkpoints.db-shm
+checkpoints.db-wal
+
+# Local/generated LanceDB and SQLite runtime data
+# Keep enterprise_analyst.db and lancedb_vkg only if you intentionally want to publish sample data.
+# lancedb_vkg/
+
+# Large exported/reference browser artifacts
+Multi-Agent System Design Architecture - Google Gemini.html
+Multi-Agent System Design Architecture - Updated.html
+Multi-Agent System Design Architecture - Google Gemini_files/
+Multi-Agent System Design Architecture - Updated_files/
+backup/
+
+# Older experimental files containing local/prototype credentials
+Working_EA_1.py
+Working_EA_GUI.py
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
