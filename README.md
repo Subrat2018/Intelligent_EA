@@ -305,28 +305,3 @@ Inspect SQLite data:
 python Scripts/CheckDb.py
 ```
 
-## Notes Before Publishing
-
-Before pushing to GitHub:
-
-- Do not commit real API keys.
-- Consider excluding runtime files such as:
-  - `chat_memory.db`
-  - `checkpoints.db`
-  - `logs/`
-  - `__pycache__/`
-- Keep sample data only if it is safe to publish.
-
-## Recommended `.gitignore`
-
-```gitignore
-__pycache__/
-*.pyc
-.venv/
-.env
-logs/
-chat_memory.db
-checkpoints.db
-checkpoints.db-shm
-checkpoints.db-wal
-```
